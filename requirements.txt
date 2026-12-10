@@ -1,0 +1,9 @@
+# Python >= 3.10. Tested with 3.13 (Google Colab, Tesla T4), 3.12 (CI) and 3.14 (local CPU).
+torch>=2.2
+numpy>=1.26
+Pillow>=10
+scikit-learn>=1.4
+PyYAML>=6
+matplotlib>=3.8
+pytest>=8
+ruff>=0.6

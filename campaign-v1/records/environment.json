@@ -1,0 +1,10 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "device": "cuda",
+  "git": "unknown",
+  "source_sha256": "8901a53e017e4a750357823eda75fc2ebab5dc9d0b4ca4793f8c968f2f1c2b72",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+}

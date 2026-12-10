@@ -1,0 +1,308 @@
+[
+  {
+    "name": "ae_bottle_s42_main",
+    "config": {
+      "method": "ae",
+      "category": "bottle",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "0cf4d6e5127b0caa30d08aa56a248e3f1604218d3470912208c0bf5b0c364339",
+    "thresholds_sha256": "81084edbd9c9f8b0163e9ab15815128ac6d446361c0a76b064d87ee0c25b33c7"
+  },
+  {
+    "name": "seg-cp_bottle_s42_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "bottle",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "98a266d0099513870acf1882a21177b3bf87040fb48100aede7766ea687bcd20",
+    "thresholds_sha256": "c3fed159b6d33b1923a6f112ed6e8239408f26d3e41682b203a3e711c3159489"
+  },
+  {
+    "name": "seg-tex_bottle_s42_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "bottle",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "257f73ace2f6820a8aa90e166603a2bf98932897126ec57767e36ffe15df2ad4",
+    "thresholds_sha256": "e85e58a18536af4c2b0465c1ac702de17917bc5cb3623643cc4cd6e676a21584"
+  },
+  {
+    "name": "ae_carpet_s42_main",
+    "config": {
+      "method": "ae",
+      "category": "carpet",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "43b1700d361cdd0bce8024d0bc8a98cceae9dc427dc7c561a9fb67adb141d508",
+    "thresholds_sha256": "86b53d6922d2de0a76a46a8bf6d0f5f39ead0d2646908b6374da58e0364f9bf5"
+  },
+  {
+    "name": "seg-cp_carpet_s42_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "carpet",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "c49e5495c3753b2426aca3601be82facd94a601a228c1a9c45c466172ee5485a",
+    "thresholds_sha256": "87a39eb0c5dfe381a01909b196fa492e28a1c174ed65c6c098cc324bc1c42d84"
+  },
+  {
+    "name": "seg-tex_carpet_s42_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "carpet",
+      "seed": 42,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "f3ca6f66d6306e193c8132d020d365b0821ca6ef8906b42436c0363dec183df4",
+    "thresholds_sha256": "39e21752f6020729bf0a2426b0ed217e805a47f1325b0ce73c951a8edeaa6563"
+  },
+  {
+    "name": "ae_bottle_s43_main",
+    "config": {
+      "method": "ae",
+      "category": "bottle",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "1c1c510a154b3f7ef2d93fc8766b32f7903eeaf5561c6f4e54cc268b048258c5",
+    "thresholds_sha256": "110e8bd75c5bcd23b4ec3fde25a59f3f21447e3fd40ca742ae41ac82721385c4"
+  },
+  {
+    "name": "seg-cp_bottle_s43_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "bottle",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "63986c408f4526963801c5bdd964df0f7003dc1310c0631613829fc61525d268",
+    "thresholds_sha256": "f976eb88317bd8364232df88b9ef8db5b1bfc2ea2e30416fbc9bd7861abfaf47"
+  },
+  {
+    "name": "seg-tex_bottle_s43_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "bottle",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "5d34d9d193b020035a6983baa416c6a3462595cafe010a108ea47b777e4fa9ae",
+    "thresholds_sha256": "041b43559cf18a4c94ef3e60a84dfa803f9f133a175ebb1429a4825f52d1914d"
+  },
+  {
+    "name": "ae_carpet_s43_main",
+    "config": {
+      "method": "ae",
+      "category": "carpet",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "5cbc1060fb8cc8f862970138f004cae2a962ae41cc97cba0137520ed17d09e18",
+    "thresholds_sha256": "60d2d20bb40ddf7c302017293b60817c5724834c3de25b5f8dd6964cdaea77bf"
+  },
+  {
+    "name": "seg-cp_carpet_s43_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "carpet",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "70c21285071d4dd6418bd0e7649beca878320ddeef63dbcbc997db2e4c1c9ad6",
+    "thresholds_sha256": "02718f99e9eee149dbe67656eece81a5d0fed84563a502b48ca06875145a8fed"
+  },
+  {
+    "name": "seg-tex_carpet_s43_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "carpet",
+      "seed": 43,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "adec26b87ed7d52964820bb408dcb013a784fb725f2c9e0b200788572825bd97",
+    "thresholds_sha256": "8e44da7d281ebabd67e9cc30aa241edc61d6d8fcf6c91aaea369e6d45532a80c"
+  },
+  {
+    "name": "ae_bottle_s44_main",
+    "config": {
+      "method": "ae",
+      "category": "bottle",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "7a206854fb6d50ee0f3af7e5e9ef560d40100d665df4dee8b9925515285e771b",
+    "thresholds_sha256": "d1900936d806e51391dffef8df88094d0ac342008f8c09bdc8f2e13ddb0f56d4"
+  },
+  {
+    "name": "seg-cp_bottle_s44_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "bottle",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "85937acd4202f8d6fd4200683bba39df649901efe04a3734cd05ff59e37f612f",
+    "thresholds_sha256": "ea4a32bf2604ff2979af551522c06096760ec87949b066e199260b40184d90fa"
+  },
+  {
+    "name": "seg-tex_bottle_s44_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "bottle",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "a2b44925035f4c61bbcebb10e0af2c2b3a5edb5dac3cab780489879c6a91d39c",
+    "thresholds_sha256": "7fe215f02104680fc0530f6ed6fae17d8b699cfad49a2ef658fdb0a04790d14e"
+  },
+  {
+    "name": "ae_carpet_s44_main",
+    "config": {
+      "method": "ae",
+      "category": "carpet",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "7b6cea8de2f88f1eb6902f43cc197c20e2b1b52cf0f30495468a70b925777961",
+    "thresholds_sha256": "2c8e805a1d95553d81786fc04db43b1ab515ae784a87b4dd683b11955fd19ee1"
+  },
+  {
+    "name": "seg-cp_carpet_s44_main",
+    "config": {
+      "method": "seg-cp",
+      "category": "carpet",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "6daa11713d6eb0ff5b749d86bca9131913abbf4264566abe8dc0630ba0cab37a",
+    "thresholds_sha256": "69d5df450f6ab689051210d14c532850dc6d49b5f93b4fa4f0ad1204eb059696"
+  },
+  {
+    "name": "seg-tex_carpet_s44_main",
+    "config": {
+      "method": "seg-tex",
+      "category": "carpet",
+      "seed": 44,
+      "size": 256,
+      "base_channels": 16,
+      "batch_size": 8,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "normal_probability": 0.5,
+      "workers": 0
+    },
+    "checkpoint_sha256": "b3d344e6a02e17edd5dfdc2a654e468ffc11660beb0c2634dd31599162f36211",
+    "thresholds_sha256": "a6da16fc30c4c7404316934630bcbccc5d03761160d6a4c6423df5d8abb977c4"
+  }
+]
