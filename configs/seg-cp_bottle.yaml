@@ -1,0 +1,11 @@
+# 100 epochs, chosen from the 5-epoch pilots. scripts/run_campaign.py overrides the seed (42, 43, 44).
+method: seg-cp
+category: bottle
+seed: 42
+size: 256
+base_channels: 16
+batch_size: 8
+epochs: 100
+learning_rate: 0.001
+normal_probability: 0.5
+workers: 0
